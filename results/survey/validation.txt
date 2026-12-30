@@ -1,0 +1,6 @@
+survey/inputs2.txt 364 of 300000 checked, all seven fields match for all eight rules.
+survey/inputs4.txt 618 of 181586 checked, all seven fields match for all eight rules.
+survey/inputs8.txt 340 of 79089 checked, all seven fields match for all eight rules.
+survey/small2.txt 32 of 1954 checked, all seven fields match for all eight rules.
+survey/small3.txt 32 of 1147 checked, all seven fields match for all eight rules.
+survey/small4.txt 30 of 746 checked, all seven fields match for all eight rules.
