@@ -1,0 +1,13 @@
+Format of r_m*.csv (written by lts_bench gen). One line per utilization stratum, starting with "R":
+
+R, m, stratum, tested,
+   missed_GEDF, missed_EDZL, missed_LTS, missed_LTSCAP, missed_PD2,
+   common,
+   then for each scheduler in the order GEDF, EDZL, LTS, LTSCAP, PD2 three numbers:
+       n_sub      tasksets in the common subset that this scheduler also schedules without a miss
+       sum_pre    sum over those tasksets of (preemptions / jobs)
+       sum_mig    sum over those tasksets of (migrations / jobs)
+
+stratum: 0 = U/m < 0.90, 1 = [0.90, 0.97), 2 = [0.97, 0.995), 3 = [0.995, 1), 4 = U/m = 1 exactly.
+common : tasksets that LTS, LTS+cap, EDZL and PD2 all schedule without a miss.
+Average preemptions per job for a scheduler = sum_pre / n_sub (same for migrations).

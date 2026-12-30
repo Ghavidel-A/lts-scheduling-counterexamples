@@ -1,0 +1,31 @@
+Recorded console output of the smaller studies reported in the paper (Python code in code/).
+The random studies were stopped by a time limit, so rerunning them on another machine gives different counts.
+
+== Priority-rule comparison (paper Table 3): python3 code/lts_variants.py rand M SECONDS SEED
+   tasksets with 0.97 <= U/m <= 1; columns are the number of tasksets with a deadline miss
+m=2 (220 s, seed 102): tested=1954   orig:2   lag:12  orig+cap:1  lag+cap:12  dens:201  llf:556
+m=3 (220 s, seed 103): tested=1147   orig:2   lag:12  orig+cap:0  lag+cap:12  dens:102  llf:503
+m=4 (220 s, seed 104): tested=746    orig:0   lag:9   orig+cap:0  lag+cap:9   dens:60   llf:331
+total                : tested=3847   orig:4   lag:33  orig+cap:1  lag+cap:33  dens:363  llf:1390
+   (orig = LTS, orig+cap = LTS+cap, lag = lag only, dens = remaining density, llf = least laxity first)
+
+== Known counterexamples, all six rules: python3 code/lts_variants.py check
+variant   cex1   cex2   cex3   cex4
+orig      MISS   MISS   MISS   MISS
+lag       ok     ok     ok     ok
+orig+cap  MISS   ok     ok     ok
+lag+cap   ok     ok     ok     ok
+dens      MISS   MISS   MISS   ok
+llf       MISS   MISS   MISS   MISS
+
+== Exhaustive enumeration (code/lts_sim.py exhaustive ...): no deadline miss for LTS
+m=1, periods <= 8, n=2..4, index tie-break only, all U<=1:        tested=1252 missed=0
+m=2, periods <= 6, n=3..5, all U<=2, five tie-break rules:         tested=5290 missed=0
+m=2, periods <= 7, n=3..5, U/m>=0.95, index tie-break only:        tested=5081 missed=0
+m=3, periods <= 6, n=4..6, U/m>=0.9, five tie-break rules:         tested=24584 missed=0
+m=2, periods <= 6, n=3..5, U/m>=0.9 (LTS and LTS+cap):             tested=2434 missed=0
+   (the same enumeration finds 2 misses for the lag-only rule, e.g. (1,2),(3,4),(2,5),(1,6),(1,6))
+   (separate run for the lag-only and lag+cap rules, m=1, periods <= 9, n=2..4, U/m>=0.9: tested=1234 missed=0)
+
+== Trace of counterexample cex1 (m=3, H=240): idle processor time 3 units, slack 2 units
+idle at t = 11, 107, 227 (pending jobs: tasks (22,48) and (14,20) only); at t = 239 all four tasks have zero laxity.
