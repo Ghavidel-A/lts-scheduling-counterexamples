@@ -1,0 +1,221 @@
+﻿case,policy,tie,m,n,H,U_over_m,load_percent,slack_in_H,outcome,stop,affected,idle_units,idle_times,zero_ids_at_last_slot,max_active_lead,first_active_lead_ge_one
+idle_240,LTS,index,3,4,240,359/360,99.722222,2,miss,240,4,3,11 107 227,1 2 3 4,5/6,
+idle_240,LTS+cap,index,3,4,240,359/360,99.722222,2,miss,240,4,3,11 107 227,1 2 3 4,5/6,
+idle_240,GEDF,index,3,4,240,359/360,99.722222,2,negative_laxity,47,1,4,11 23 35 35,1 2,39/10,4
+idle_240,EDZL,index,3,4,240,359/360,99.722222,2,negative_laxity,92,1,7,11 23 35 35 59 71 83,1 2 3 4,39/10,4
+idle_240,LTS,reverse,3,4,240,359/360,99.722222,2,miss,240,1,3,11 107 227,1 2 3 4,5/6,
+idle_240,LTS+cap,reverse,3,4,240,359/360,99.722222,2,miss,240,1,3,11 107 227,1 2 3 4,5/6,
+idle_240,GEDF,reverse,3,4,240,359/360,99.722222,2,negative_laxity,47,1,4,11 23 35 35,1 2,39/10,4
+idle_240,EDZL,reverse,3,4,240,359/360,99.722222,2,negative_laxity,92,1,7,11 23 35 35 59 71 83,1 2 3 4,39/10,4
+idle_240,LTS,shortest,3,4,240,359/360,99.722222,2,miss,240,2,3,11 107 227,1 2 3 4,5/6,
+idle_240,LTS+cap,shortest,3,4,240,359/360,99.722222,2,miss,240,2,3,11 107 227,1 2 3 4,5/6,
+idle_240,GEDF,shortest,3,4,240,359/360,99.722222,2,negative_laxity,47,1,4,11 23 35 35,1 2,39/10,4
+idle_240,EDZL,shortest,3,4,240,359/360,99.722222,2,negative_laxity,92,1,7,11 23 35 35 59 71 83,1 2 3 4,39/10,4
+idle_240,LTS,longest,3,4,240,359/360,99.722222,2,miss,240,4,3,11 107 227,1 2 3 4,5/6,
+idle_240,LTS+cap,longest,3,4,240,359/360,99.722222,2,miss,240,4,3,11 107 227,1 2 3 4,5/6,
+idle_240,GEDF,longest,3,4,240,359/360,99.722222,2,negative_laxity,47,1,4,11 23 35 35,1 2,39/10,4
+idle_240,EDZL,longest,3,4,240,359/360,99.722222,2,negative_laxity,92,1,7,11 23 35 35 59 71 83,1 2 3 4,39/10,4
+idle_240,LTS,previous,3,4,240,359/360,99.722222,2,miss,240,3,3,11 107 227,1 2 3 4,5/6,
+idle_240,LTS+cap,previous,3,4,240,359/360,99.722222,2,miss,240,3,3,11 107 227,1 2 3 4,5/6,
+idle_240,GEDF,previous,3,4,240,359/360,99.722222,2,negative_laxity,47,1,4,11 23 35 35,1 2,39/10,4
+idle_240,EDZL,previous,3,4,240,359/360,99.722222,2,negative_laxity,92,1,7,11 23 35 35 59 71 83,1 2 3 4,39/10,4
+lag_example,LTS,index,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,LTS+cap,index,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,GEDF,index,2,5,60,119/120,99.166667,1,pass,60,,1,23,4 5,3/5,
+lag_example,EDZL,index,2,5,60,119/120,99.166667,1,pass,60,,1,23,4 5,3/5,
+lag_example,lag,index,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,lag+cap,index,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,weighted_lag,index,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,unit_weight,index,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,LTS,reverse,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,LTS+cap,reverse,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,GEDF,reverse,2,5,60,119/120,99.166667,1,negative_laxity,34,2,1,29,2,3/5,
+lag_example,EDZL,reverse,2,5,60,119/120,99.166667,1,pass,60,,1,29,1 2,3/5,
+lag_example,lag,reverse,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,lag+cap,reverse,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,weighted_lag,reverse,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,unit_weight,reverse,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,LTS,shortest,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,LTS+cap,shortest,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,GEDF,shortest,2,5,60,119/120,99.166667,1,pass,60,,1,23,4 5,3/5,
+lag_example,EDZL,shortest,2,5,60,119/120,99.166667,1,pass,60,,1,23,4 5,3/5,
+lag_example,lag,shortest,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,lag+cap,shortest,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,weighted_lag,shortest,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,unit_weight,shortest,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,LTS,longest,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,LTS+cap,longest,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,GEDF,longest,2,5,60,119/120,99.166667,1,negative_laxity,34,2,1,29,2,3/5,
+lag_example,EDZL,longest,2,5,60,119/120,99.166667,1,pass,60,,1,29,1 2,3/5,
+lag_example,lag,longest,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,lag+cap,longest,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,weighted_lag,longest,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,unit_weight,longest,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+lag_example,LTS,previous,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,LTS+cap,previous,2,5,60,119/120,99.166667,1,pass,60,,1,59,1,3/5,
+lag_example,GEDF,previous,2,5,60,119/120,99.166667,1,pass,60,,1,23,4 5,3/5,
+lag_example,EDZL,previous,2,5,60,119/120,99.166667,1,pass,60,,1,23,4 5,3/5,
+lag_example,lag,previous,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,lag+cap,previous,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,weighted_lag,previous,2,5,60,119/120,99.166667,1,miss,40,3,1,29,1 2 3,3/5,
+lag_example,unit_weight,previous,2,5,60,119/120,99.166667,1,pass,60,,1,59,2,3/5,
+below97_m2,LTS,index,2,8,12,23/24,95.833333,1,miss,8,3,0,,1 2 3,0,
+below97_m2,LTS+cap,index,2,8,12,23/24,95.833333,1,miss,8,3,0,,1 2 3,0,
+below97_m2,GEDF,index,2,8,12,23/24,95.833333,1,pass,12,,1,11,3,0,
+below97_m2,EDZL,index,2,8,12,23/24,95.833333,1,pass,12,,1,11,3,0,
+below97_m2,LTS,reverse,2,8,12,23/24,95.833333,1,miss,8,1,0,,1 2 3,0,
+below97_m2,LTS+cap,reverse,2,8,12,23/24,95.833333,1,miss,8,1,0,,1 2 3,0,
+below97_m2,GEDF,reverse,2,8,12,23/24,95.833333,1,pass,12,,1,11,1,0,
+below97_m2,EDZL,reverse,2,8,12,23/24,95.833333,1,pass,12,,1,11,1,0,
+below97_m2,LTS,shortest,2,8,12,23/24,95.833333,1,miss,8,3,0,,1 2 3,0,
+below97_m2,LTS+cap,shortest,2,8,12,23/24,95.833333,1,miss,8,3,0,,1 2 3,0,
+below97_m2,GEDF,shortest,2,8,12,23/24,95.833333,1,pass,12,,1,11,3,0,
+below97_m2,EDZL,shortest,2,8,12,23/24,95.833333,1,pass,12,,1,11,3,0,
+below97_m2,LTS,longest,2,8,12,23/24,95.833333,1,miss,8,3,0,,1 2 3,0,
+below97_m2,LTS+cap,longest,2,8,12,23/24,95.833333,1,miss,8,3,0,,1 2 3,0,
+below97_m2,GEDF,longest,2,8,12,23/24,95.833333,1,pass,12,,1,11,3,0,
+below97_m2,EDZL,longest,2,8,12,23/24,95.833333,1,pass,12,,1,11,3,0,
+below97_m2,LTS,previous,2,8,12,23/24,95.833333,1,miss,8,3,0,,1 2 3,0,
+below97_m2,LTS+cap,previous,2,8,12,23/24,95.833333,1,miss,8,3,0,,1 2 3,0,
+below97_m2,GEDF,previous,2,8,12,23/24,95.833333,1,pass,12,,1,11,2,0,
+below97_m2,EDZL,previous,2,8,12,23/24,95.833333,1,pass,12,,1,11,2,0,
+below97_m4,LTS,index,4,13,18,17/18,94.444444,4,miss,6,6,0,,2 3 4 5 6,0,
+below97_m4,LTS+cap,index,4,13,18,17/18,94.444444,4,miss,6,6,0,,2 3 4 5 6,0,
+below97_m4,GEDF,index,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,5 6,0,
+below97_m4,EDZL,index,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,5 6,0,
+below97_m4,LTS,reverse,4,13,18,17/18,94.444444,4,miss,6,1,0,,1 2 3 4 5,0,
+below97_m4,LTS+cap,reverse,4,13,18,17/18,94.444444,4,miss,6,1,0,,1 2 3 4 5,0,
+below97_m4,GEDF,reverse,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,1 2,0,
+below97_m4,EDZL,reverse,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,1 2,0,
+below97_m4,LTS,shortest,4,13,18,17/18,94.444444,4,miss,6,6,0,,2 3 4 5 6,0,
+below97_m4,LTS+cap,shortest,4,13,18,17/18,94.444444,4,miss,6,6,0,,2 3 4 5 6,0,
+below97_m4,GEDF,shortest,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,5 6,0,
+below97_m4,EDZL,shortest,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,5 6,0,
+below97_m4,LTS,longest,4,13,18,17/18,94.444444,4,miss,6,6,0,,2 3 4 5 6,0,
+below97_m4,LTS+cap,longest,4,13,18,17/18,94.444444,4,miss,6,6,0,,2 3 4 5 6,0,
+below97_m4,GEDF,longest,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,5 6,0,
+below97_m4,EDZL,longest,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,5 6,0,
+below97_m4,LTS,previous,4,13,18,17/18,94.444444,4,miss,6,6,0,,1 2 4 5 6,0,
+below97_m4,LTS+cap,previous,4,13,18,17/18,94.444444,4,miss,6,6,0,,1 2 4 5 6,0,
+below97_m4,GEDF,previous,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,5 6,0,
+below97_m4,EDZL,previous,4,13,18,17/18,94.444444,4,pass,18,,4,7 15 17 17,5 6,0,
+below97_m8,LTS,index,8,25,18,67/72,93.055556,10,miss,6,12,0,,4 5 6 7 8 9 10 11 12,0,
+below97_m8,LTS+cap,index,8,25,18,67/72,93.055556,10,miss,6,12,0,,4 5 6 7 8 9 10 11 12,0,
+below97_m8,GEDF,index,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,9 10 11 12,0,
+below97_m8,EDZL,index,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,9 10 11 12,0,
+below97_m8,LTS,reverse,8,25,18,67/72,93.055556,10,miss,6,1,0,,1 2 3 4 5 6 7 8 9,0,
+below97_m8,LTS+cap,reverse,8,25,18,67/72,93.055556,10,miss,6,1,0,,1 2 3 4 5 6 7 8 9,0,
+below97_m8,GEDF,reverse,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,1 2 3 4,0,
+below97_m8,EDZL,reverse,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,1 2 3 4,0,
+below97_m8,LTS,shortest,8,25,18,67/72,93.055556,10,miss,6,12,0,,4 5 6 7 8 9 10 11 12,0,
+below97_m8,LTS+cap,shortest,8,25,18,67/72,93.055556,10,miss,6,12,0,,4 5 6 7 8 9 10 11 12,0,
+below97_m8,GEDF,shortest,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,9 10 11 12,0,
+below97_m8,EDZL,shortest,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,9 10 11 12,0,
+below97_m8,LTS,longest,8,25,18,67/72,93.055556,10,miss,6,12,0,,4 5 6 7 8 9 10 11 12,0,
+below97_m8,LTS+cap,longest,8,25,18,67/72,93.055556,10,miss,6,12,0,,4 5 6 7 8 9 10 11 12,0,
+below97_m8,GEDF,longest,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,9 10 11 12,0,
+below97_m8,EDZL,longest,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,9 10 11 12,0,
+below97_m8,LTS,previous,8,25,18,67/72,93.055556,10,miss,6,12,0,,1 2 3 4 8 9 10 11 12,0,
+below97_m8,LTS+cap,previous,8,25,18,67/72,93.055556,10,miss,6,12,0,,1 2 3 4 8 9 10 11 12,0,
+below97_m8,GEDF,previous,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,9 10 11 12,0,
+below97_m8,EDZL,previous,8,25,18,67/72,93.055556,10,pass,18,,10,7 7 7 15 15 15 17 17 17 17,9 10 11 12,0,
+cap_hurts,LTS,index,4,5,120,1,100.000000,0,pass,120,,0,,1 2 3 4,37/20,20
+cap_hurts,LTS+cap,index,4,5,120,1,100.000000,0,miss,120,5,1,39,1 2 3 4 5,1,20
+cap_hurts,GEDF,index,4,5,120,1,100.000000,0,negative_laxity,36,4,5,7 15 23 23 31,4,19/3,3
+cap_hurts,EDZL,index,4,5,120,1,100.000000,0,negative_laxity,53,5,8,7 15 23 23 31 39 39 47,1 2 3 4 5,19/3,3
+cap_hurts,LTS,reverse,4,5,120,1,100.000000,0,pass,120,,0,,1 2 3 4,37/20,20
+cap_hurts,LTS+cap,reverse,4,5,120,1,100.000000,0,miss,120,1,1,39,1 2 3 4 5,1,20
+cap_hurts,GEDF,reverse,4,5,120,1,100.000000,0,negative_laxity,43,5,7,7 15 23 23 31 39 39,5,19/3,3
+cap_hurts,EDZL,reverse,4,5,120,1,100.000000,0,negative_laxity,53,5,8,7 15 23 23 31 39 39 47,1 2 3 4 5,19/3,3
+cap_hurts,LTS,shortest,4,5,120,1,100.000000,0,pass,120,,0,,1 2 3 4,37/20,20
+cap_hurts,LTS+cap,shortest,4,5,120,1,100.000000,0,miss,120,4,1,39,1 2 3 4 5,1,20
+cap_hurts,GEDF,shortest,4,5,120,1,100.000000,0,negative_laxity,36,4,5,7 15 23 23 31,4,19/3,3
+cap_hurts,EDZL,shortest,4,5,120,1,100.000000,0,negative_laxity,53,5,8,7 15 23 23 31 39 39 47,1 2 3 4 5,19/3,3
+cap_hurts,LTS,longest,4,5,120,1,100.000000,0,pass,120,,0,,1 2 3 4,37/20,20
+cap_hurts,LTS+cap,longest,4,5,120,1,100.000000,0,miss,120,2,1,39,1 2 3 4 5,1,20
+cap_hurts,GEDF,longest,4,5,120,1,100.000000,0,negative_laxity,43,5,7,7 15 23 23 31 39 39,5,19/3,3
+cap_hurts,EDZL,longest,4,5,120,1,100.000000,0,negative_laxity,53,5,8,7 15 23 23 31 39 39 47,1 2 3 4 5,19/3,3
+cap_hurts,LTS,previous,4,5,120,1,100.000000,0,pass,120,,0,,1 2 3 4,37/20,20
+cap_hurts,LTS+cap,previous,4,5,120,1,100.000000,0,miss,120,5,1,39,1 2 3 4 5,1,20
+cap_hurts,GEDF,previous,4,5,120,1,100.000000,0,negative_laxity,37,4,5,7 15 23 23 31,4,19/3,3
+cap_hurts,EDZL,previous,4,5,120,1,100.000000,0,negative_laxity,53,5,8,7 15 23 23 31 39 39 47,1 2 3 4 5,19/3,3
+cap_helps,LTS,index,2,4,120,239/240,99.583333,1,miss,30,4,0,,2 3 4,87/40,14
+cap_helps,LTS+cap,index,2,4,120,239/240,99.583333,1,pass,120,,1,119,3,21/20,14
+cap_helps,GEDF,index,2,4,120,239/240,99.583333,1,negative_laxity,4,1,0,,1,2,2
+cap_helps,EDZL,index,2,4,120,239/240,99.583333,1,negative_laxity,119,4,3,29 59 89,1 3 4,11/2,2
+cap_helps,LTS,reverse,2,4,120,239/240,99.583333,1,miss,30,2,0,,2 3 4,87/40,14
+cap_helps,LTS+cap,reverse,2,4,120,239/240,99.583333,1,pass,120,,1,119,3,21/20,14
+cap_helps,GEDF,reverse,2,4,120,239/240,99.583333,1,negative_laxity,4,1,0,,1,23/10,2
+cap_helps,EDZL,reverse,2,4,120,239/240,99.583333,1,negative_laxity,119,1,3,29 59 89,1 2 3,62/15,2
+cap_helps,LTS,shortest,2,4,120,239/240,99.583333,1,miss,30,4,0,,2 3 4,87/40,14
+cap_helps,LTS+cap,shortest,2,4,120,239/240,99.583333,1,pass,120,,1,119,3,21/20,14
+cap_helps,GEDF,shortest,2,4,120,239/240,99.583333,1,negative_laxity,4,1,0,,1,2,2
+cap_helps,EDZL,shortest,2,4,120,239/240,99.583333,1,negative_laxity,119,1,3,29 59 89,1 3 4,11/2,2
+cap_helps,LTS,longest,2,4,120,239/240,99.583333,1,miss,30,2,0,,2 3 4,87/40,14
+cap_helps,LTS+cap,longest,2,4,120,239/240,99.583333,1,pass,120,,1,119,3,21/20,14
+cap_helps,GEDF,longest,2,4,120,239/240,99.583333,1,negative_laxity,4,1,0,,1,2,2
+cap_helps,EDZL,longest,2,4,120,239/240,99.583333,1,negative_laxity,119,2,3,29 59 89,1 2 4,6,2
+cap_helps,LTS,previous,2,4,120,239/240,99.583333,1,miss,30,4,0,,2 3 4,87/40,14
+cap_helps,LTS+cap,previous,2,4,120,239/240,99.583333,1,pass,120,,1,119,3,21/20,14
+cap_helps,GEDF,previous,2,4,120,239/240,99.583333,1,negative_laxity,4,1,0,,1,2,2
+cap_helps,EDZL,previous,2,4,120,239/240,99.583333,1,negative_laxity,119,2,3,29 59 89,1 2 4,6,2
+short_idle,LTS,index,3,4,20,1,100.000000,0,miss,20,4,1,9,1 2 3 4,4/5,
+short_idle,LTS+cap,index,3,4,20,1,100.000000,0,miss,20,4,1,9,1 2 3 4,4/5,
+short_idle,GEDF,index,3,4,20,1,100.000000,0,negative_laxity,13,4,1,9,4,3,4
+short_idle,EDZL,index,3,4,20,1,100.000000,0,miss,20,4,1,9,1 2 3 4,3,4
+short_idle,LTS,reverse,3,4,20,1,100.000000,0,miss,20,1,1,9,1 2 3 4,4/5,
+short_idle,LTS+cap,reverse,3,4,20,1,100.000000,0,miss,20,1,1,9,1 2 3 4,4/5,
+short_idle,GEDF,reverse,3,4,20,1,100.000000,0,negative_laxity,6,3,0,,3,11/4,2
+short_idle,EDZL,reverse,3,4,20,1,100.000000,0,miss,20,1,1,9,1 2 3 4,11/4,2
+short_idle,LTS,shortest,3,4,20,1,100.000000,0,miss,20,4,1,9,1 2 3 4,4/5,
+short_idle,LTS+cap,shortest,3,4,20,1,100.000000,0,miss,20,4,1,9,1 2 3 4,4/5,
+short_idle,GEDF,shortest,3,4,20,1,100.000000,0,negative_laxity,13,4,1,9,4,3,4
+short_idle,EDZL,shortest,3,4,20,1,100.000000,0,miss,20,4,1,9,1 2 3 4,3,4
+short_idle,LTS,longest,3,4,20,1,100.000000,0,miss,20,2,1,9,1 2 3 4,4/5,
+short_idle,LTS+cap,longest,3,4,20,1,100.000000,0,miss,20,2,1,9,1 2 3 4,4/5,
+short_idle,GEDF,longest,3,4,20,1,100.000000,0,negative_laxity,12,2,1,9,2,11/4,4
+short_idle,EDZL,longest,3,4,20,1,100.000000,0,miss,20,2,1,9,1 2 3 4,7/2,4
+short_idle,LTS,previous,3,4,20,1,100.000000,0,miss,20,1,1,9,1 2 3 4,4/5,
+short_idle,LTS+cap,previous,3,4,20,1,100.000000,0,miss,20,1,1,9,1 2 3 4,4/5,
+short_idle,GEDF,previous,3,4,20,1,100.000000,0,negative_laxity,12,2,1,9,2,11/4,4
+short_idle,EDZL,previous,3,4,20,1,100.000000,0,miss,20,1,1,9,1 2 3 4,13/4,4
+tie_sensitive,LTS,index,3,4,18,1,100.000000,0,miss,18,4,1,8,1 2 3 4,7/9,
+tie_sensitive,LTS+cap,index,3,4,18,1,100.000000,0,miss,18,4,1,8,1 2 3 4,7/9,
+tie_sensitive,GEDF,index,3,4,18,1,100.000000,0,negative_laxity,6,4,0,,4,5/2,2
+tie_sensitive,EDZL,index,3,4,18,1,100.000000,0,miss,18,4,1,8,1 2 3 4,5/2,2
+tie_sensitive,LTS,reverse,3,4,18,1,100.000000,0,pass,18,,0,,1 2 4,7/9,
+tie_sensitive,LTS+cap,reverse,3,4,18,1,100.000000,0,pass,18,,0,,1 2 4,7/9,
+tie_sensitive,GEDF,reverse,3,4,18,1,100.000000,0,negative_laxity,11,1,1,8,1,25/9,4
+tie_sensitive,EDZL,reverse,3,4,18,1,100.000000,0,miss,18,1,1,8,1 2 3 4,10/3,4
+tie_sensitive,LTS,shortest,3,4,18,1,100.000000,0,miss,18,4,1,8,1 2 3 4,7/9,
+tie_sensitive,LTS+cap,shortest,3,4,18,1,100.000000,0,miss,18,4,1,8,1 2 3 4,7/9,
+tie_sensitive,GEDF,shortest,3,4,18,1,100.000000,0,negative_laxity,6,4,0,,4,5/2,2
+tie_sensitive,EDZL,shortest,3,4,18,1,100.000000,0,miss,18,4,1,8,1 2 3 4,5/2,2
+tie_sensitive,LTS,longest,3,4,18,1,100.000000,0,pass,18,,0,,2 3 4,7/9,
+tie_sensitive,LTS+cap,longest,3,4,18,1,100.000000,0,pass,18,,0,,2 3 4,7/9,
+tie_sensitive,GEDF,longest,3,4,18,1,100.000000,0,negative_laxity,6,4,0,,4,5/2,2
+tie_sensitive,EDZL,longest,3,4,18,1,100.000000,0,miss,18,3,1,8,1 2 3 4,5/2,2
+tie_sensitive,LTS,previous,3,4,18,1,100.000000,0,miss,18,1,1,8,1 2 3 4,7/9,
+tie_sensitive,LTS+cap,previous,3,4,18,1,100.000000,0,miss,18,1,1,8,1 2 3 4,7/9,
+tie_sensitive,GEDF,previous,3,4,18,1,100.000000,0,negative_laxity,6,4,0,,4,5/2,2
+tie_sensitive,EDZL,previous,3,4,18,1,100.000000,0,miss,18,1,1,8,1 2 3 4,5/2,2
+unrestricted_n,LTS,index,8,31,18,125/144,86.805556,19,miss,6,9,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,LTS+cap,index,8,31,18,125/144,86.805556,19,miss,6,9,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,GEDF,index,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,9,0,
+unrestricted_n,EDZL,index,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,9,0,
+unrestricted_n,LTS,reverse,8,31,18,125/144,86.805556,19,miss,6,1,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,LTS+cap,reverse,8,31,18,125/144,86.805556,19,miss,6,1,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,GEDF,reverse,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,1,0,
+unrestricted_n,EDZL,reverse,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,1,0,
+unrestricted_n,LTS,shortest,8,31,18,125/144,86.805556,19,miss,6,9,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,LTS+cap,shortest,8,31,18,125/144,86.805556,19,miss,6,9,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,GEDF,shortest,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,9,0,
+unrestricted_n,EDZL,shortest,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,9,0,
+unrestricted_n,LTS,longest,8,31,18,125/144,86.805556,19,miss,6,9,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,LTS+cap,longest,8,31,18,125/144,86.805556,19,miss,6,9,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,GEDF,longest,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,9,0,
+unrestricted_n,EDZL,longest,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,9,0,
+unrestricted_n,LTS,previous,8,31,18,125/144,86.805556,19,miss,6,9,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,LTS+cap,previous,8,31,18,125/144,86.805556,19,miss,6,9,0,,1 2 3 4 5 6 7 8 9,0,
+unrestricted_n,GEDF,previous,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,9,0,
+unrestricted_n,EDZL,previous,8,31,18,125/144,86.805556,19,pass,18,,19,7 7 7 7 7 7 15 15 15 15 15 15 17 17 17 17 17 17 17,9,0,

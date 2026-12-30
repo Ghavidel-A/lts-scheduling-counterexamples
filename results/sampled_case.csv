@@ -1,0 +1,11 @@
+﻿case,policy,tie,m,n,H,U_over_m,load_percent,slack_in_H,outcome,stop,affected,idle_units,idle_times,zero_ids_at_last_slot,max_active_lead,first_active_lead_ge_one
+m4_id22740,LTS,index,4,14,720,1,100.000000,0,pass,720,,0,,2 8 12 14,15/8,6
+m4_id22740,LTS+cap,index,4,14,720,1,100.000000,0,miss,108,14,0,,2 4 8 12 14,9/8,6
+m4_id22740,LTS,reverse,4,14,720,1,100.000000,0,pass,720,,0,,2 8 12 14,15/8,6
+m4_id22740,LTS+cap,reverse,4,14,720,1,100.000000,0,miss,108,2,0,,2 4 8 12 14,9/8,6
+m4_id22740,LTS,shortest,4,14,720,1,100.000000,0,pass,720,,0,,2 8 12 14,15/8,6
+m4_id22740,LTS+cap,shortest,4,14,720,1,100.000000,0,miss,108,2,0,,2 4 8 12 14,9/8,6
+m4_id22740,LTS,longest,4,14,720,1,100.000000,0,pass,720,,0,,2 8 12 14,15/8,6
+m4_id22740,LTS+cap,longest,4,14,720,1,100.000000,0,miss,108,14,0,,2 4 8 12 14,9/8,6
+m4_id22740,LTS,previous,4,14,720,1,100.000000,0,pass,720,,0,,2 8 12 14,15/8,6
+m4_id22740,LTS+cap,previous,4,14,720,1,100.000000,0,miss,108,14,0,,2 4 8 12 14,9/8,6

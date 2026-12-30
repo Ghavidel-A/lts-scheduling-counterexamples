@@ -1,0 +1,4 @@
+LTS,cap,n,changed,zero_idle_lts,zero_idle_cap,different_stop
+False,True,1,1,1,1,1
+True,False,180,180,180,169,180
+True,True,16,8,14,14,1

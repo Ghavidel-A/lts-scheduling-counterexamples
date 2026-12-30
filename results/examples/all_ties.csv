@@ -1,0 +1,39 @@
+﻿case,policy,outcome,stop,idle_times,affected,max_states_per_layer,max_active_lead_across_paths
+idle_240,LTS,miss,240,11 107 227,1,2,5/6
+idle_240,LTS,miss,240,11 107 227,2,2,5/6
+idle_240,LTS,miss,240,11 107 227,3,2,5/6
+idle_240,LTS,miss,240,11 107 227,4,2,5/6
+idle_240,LTS+cap,miss,240,11 107 227,1,2,5/6
+idle_240,LTS+cap,miss,240,11 107 227,2,2,5/6
+idle_240,LTS+cap,miss,240,11 107 227,3,2,5/6
+idle_240,LTS+cap,miss,240,11 107 227,4,2,5/6
+lag_example,LTS,pass,60,59,,2,3/5
+lag_example,LTS+cap,pass,60,59,,2,3/5
+cap_hurts,LTS,pass,120,,,2,37/20
+cap_hurts,LTS+cap,miss,120,39,1,2,1
+cap_hurts,LTS+cap,miss,120,39,2,2,1
+cap_hurts,LTS+cap,miss,120,39,3,2,1
+cap_hurts,LTS+cap,miss,120,39,4,2,1
+cap_hurts,LTS+cap,miss,120,39,5,2,1
+cap_helps,LTS,miss,30,,2,1,87/40
+cap_helps,LTS,miss,30,,3,1,87/40
+cap_helps,LTS,miss,30,,4,1,87/40
+cap_helps,LTS+cap,pass,120,119,,1,21/20
+short_idle,LTS,miss,20,9,1,2,4/5
+short_idle,LTS,miss,20,9,2,2,4/5
+short_idle,LTS,miss,20,9,3,2,4/5
+short_idle,LTS,miss,20,9,4,2,4/5
+short_idle,LTS+cap,miss,20,9,1,2,4/5
+short_idle,LTS+cap,miss,20,9,2,2,4/5
+short_idle,LTS+cap,miss,20,9,3,2,4/5
+short_idle,LTS+cap,miss,20,9,4,2,4/5
+tie_sensitive,LTS,miss,18,8,1,3,7/9
+tie_sensitive,LTS,miss,18,8,2,3,7/9
+tie_sensitive,LTS,miss,18,8,3,3,7/9
+tie_sensitive,LTS,miss,18,8,4,3,7/9
+tie_sensitive,LTS,pass,18,,,3,7/9
+tie_sensitive,LTS+cap,miss,18,8,1,3,7/9
+tie_sensitive,LTS+cap,miss,18,8,2,3,7/9
+tie_sensitive,LTS+cap,miss,18,8,3,3,7/9
+tie_sensitive,LTS+cap,miss,18,8,4,3,7/9
+tie_sensitive,LTS+cap,pass,18,,,3,7/9
