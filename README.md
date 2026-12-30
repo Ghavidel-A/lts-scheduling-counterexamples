@@ -1,8 +1,8 @@
 # Supplementary Materials and Reproducibility Package
 
-**Linear task scheduling can miss deadlines on multiprocessors without prior processor idling**
+**Linear task scheduling can miss deadlines on multiprocessors without prior processor idling (Scientific Reports)**
 
-Abolfazl Ghavidel and Peyman Neamatollahi
+# Abolfazl Ghavidel, and Peyman Neamatollahi
 
 ## Start here
 
