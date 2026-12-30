@@ -1,0 +1,5 @@
+examples.txt 10 of 10 checked, all seven fields match for all eight rules.
+inputs2.txt 63 of 25000 checked, all seven fields match for all eight rules.
+inputs4.txt 133 of 25000 checked, all seven fields match for all eight rules.
+inputs8.txt 149 of 25000 checked, all seven fields match for all eight rules.
+Total 355 inputs, 2840 schedules.
